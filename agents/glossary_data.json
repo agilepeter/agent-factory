@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-10-01",
-    "count": 81
+    "updated": "2026-11-01",
+    "count": 85
   },
   "terms": [
     {
@@ -651,6 +651,38 @@
       "definition": "Early stopping is like having a manager who checks on a worker's progress and stops them when they've done enough. In machine learning, it's a technique where you monitor a model's performance on a validation set during training and stop the training process when the performance starts to degrade. This helps prevent overfitting and saves computational resources. By stopping early, you can avoid wasting time and resources on unnecessary training iterations.",
       "category": "techniques",
       "added_date": "2026-10-01"
+    },
+    {
+      "id": "data-silo",
+      "term": "Data Silo",
+      "aka": null,
+      "definition": "A data silo is like a separate kitchen in a big restaurant - it's a isolated collection of data that's not easily accessible or usable by other parts of the system. This can happen when different teams or departments collect and store their own data without sharing it with others. As a result, the data becomes fragmented and can't be used to inform decisions or train models across the organization. Breaking down data silos is crucial for building effective AI systems.",
+      "category": "concepts",
+      "added_date": "2026-11-01"
+    },
+    {
+      "id": "data-normalization",
+      "term": "Data Normalization",
+      "aka": null,
+      "definition": "Data normalization is like adjusting the volume on your stereo - it ensures all your data is on the same scale, so some features don't overpower others. This prevents models from giving too much weight to certain characteristics, leading to better predictions. For example, if you're training a model on house prices, you might normalize the number of bedrooms and square footage so they're both on a scale of 0 to 1.",
+      "category": "concepts",
+      "added_date": "2026-11-01"
+    },
+    {
+      "id": "domain-adaptation",
+      "term": "Domain Adaptation",
+      "aka": null,
+      "definition": "Domain adaptation is like moving to a new city - you need to adjust to the local culture and customs. In AI, it means training a model on one dataset (the 'source' domain) and then fine-tuning it to work well on another dataset (the 'target' domain) that has different characteristics. This is useful when you have a lot of labeled data in one area, but limited data in another area where you still want to apply the model.",
+      "category": "techniques",
+      "added_date": "2026-11-01"
+    },
+    {
+      "id": "data-sparsity",
+      "term": "Data Sparsity",
+      "aka": null,
+      "definition": "Data sparsity refers to the issue of having too few data points in certain areas of your dataset, making it hard for models to learn from them. Think of it like trying to learn a new language by only hearing a few words - you won't get a good sense of how they fit together. This can lead to poor model performance, especially in areas where data is scarce. It's like trying to navigate a map with big empty spaces - you can't make informed decisions without enough information.",
+      "category": "concepts",
+      "added_date": "2026-11-01"
     }
   ]
 }
