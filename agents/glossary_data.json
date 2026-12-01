@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-11-01",
-    "count": 85
+    "updated": "2026-12-01",
+    "count": 89
   },
   "terms": [
     {
@@ -683,6 +683,38 @@
       "definition": "Data sparsity refers to the issue of having too few data points in certain areas of your dataset, making it hard for models to learn from them. Think of it like trying to learn a new language by only hearing a few words - you won't get a good sense of how they fit together. This can lead to poor model performance, especially in areas where data is scarce. It's like trying to navigate a map with big empty spaces - you can't make informed decisions without enough information.",
       "category": "concepts",
       "added_date": "2026-11-01"
+    },
+    {
+      "id": "data-masking",
+      "term": "Data Masking",
+      "aka": null,
+      "definition": "Data masking is like using a secure wallet to hide your credit card number when making online purchases. It's a technique to protect sensitive information by replacing it with fictional but realistic data, making it useless to unauthorized parties. This way, even if data is accessed, it can't be used for malicious purposes. For instance, masking dates of birth with similar but incorrect dates preserves data patterns without revealing actual sensitive information.",
+      "category": "security",
+      "added_date": "2026-12-01"
+    },
+    {
+      "id": "cross-validation",
+      "term": "Cross-Validation",
+      "aka": null,
+      "definition": "Cross-validation is like testing a chef's skills by having them cook for different dinner parties. You're evaluating how well they can adapt to new situations. In AI, it means training and testing a model on multiple subsets of data to see how well it generalizes. This helps ensure the model isn't just memorizing one specific set of examples.",
+      "category": "techniques",
+      "added_date": "2026-12-01"
+    },
+    {
+      "id": "ensemble-method",
+      "term": "Ensemble Method",
+      "aka": null,
+      "definition": "Think of an ensemble method like a team of experts. Just as a medical diagnosis is more accurate when multiple doctors agree, an ensemble method combines the predictions of multiple models to improve overall performance. This approach can reduce errors and increase robustness, much like how a diverse team can cover each other's blind spots. By combining different models, you can create a more reliable and accurate prediction system.",
+      "category": "techniques",
+      "added_date": "2026-12-01"
+    },
+    {
+      "id": "data-sharding",
+      "term": "Data Sharding",
+      "aka": null,
+      "definition": "Data sharding is like dividing a big library into smaller, manageable branches. Each branch has a subset of the total books, making it easier to find and update specific books. In AI, data sharding splits large datasets into smaller, independent pieces that can be processed and stored more efficiently, improving model training and inference times. This approach is particularly useful when dealing with massive datasets that don't fit into a single machine's memory.",
+      "category": "infrastructure",
+      "added_date": "2026-12-01"
     }
   ]
 }

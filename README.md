@@ -213,4 +213,4 @@ MIT — use it however you want.
 
 ---
 
-_📊 Library: 84 agents · 20 playbooks · 85 glossary · 12 guides · 60 bonus prompts · Last verified by CI: 2026-11-01_
+_📊 Library: 84 agents · 20 playbooks · 89 glossary · 12 guides · 60 bonus prompts · Last verified by CI: 2026-12-01_
